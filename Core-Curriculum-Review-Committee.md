@@ -1,5 +1,3 @@
-# Core Curriculum Review Committee
-
 This describes the overall premise of a group of folks wanting to review the curriculum for Ada Developer Academy's core program.
 
 This committee should be a group of individuals from different backgrounds committed to the **quality and practicality** of this curriculum, the program it supports (Ada Developer Academy's core program), and [the mission it supports](https://adadevelopersacademy.org/organization/).
