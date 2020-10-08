@@ -65,24 +65,43 @@ As much as possible, as long as the context allows...
 
 ## Lesson Structure
 
+A lesson is something that **teaches/introduces knowledge for 1-5 specific learning goals**, **reinforces knowledge for 1-5 specific learning goals,** or **practices a skill for 1-5 specific learning goals.**
+
+There are three kinds of lessons:
+
+1. Content Lessons
+    * Best for teaching or introducing knowledge for 1-5 specific LGs.
+    * Great at the "Knowledge," "Understanding," and "Applying" levels of Bloom's Taxonomy.
+    * Content Lessons will have 0+ sections that are either focused on teaching a concept, or guided directions for implementing something.
+2. Exercises
+    * Best for reinforcing knowledge or practicing a skill for 1-5 specific LGs.
+    * Great at the "Knowledge," "Understanding," and "Applying" levels of Bloom's Taxonomy.
+    * Exercises will have 1+ sections that outline the expectations, how someone knows they've met the expectations, and the directions to lead to that goal.
+
+### Structuring a Content Lesson
+
+Content lessons are a **type** of lesson.
+
 Overall, lessons, or very large sections of lesson, should try to follow this format as much as possible:
 
+1. Say what we need before we get started
 1. Say what you will say
 1. Say it
 1. Say what you said
 
 With more detail...
 
-1. Provide the Learning Objectives and the lesson video
-2. Spell out what the structure of the lesson will be, preferably in a list. If you use a list, each list item in this list can/should match a header inside this lesson.
-3. Provide theory/motivation/background/context. This is ideally more of a "story." It shouldn't _teach_ anything at this point. The purpose of this section should be to
+1. Provide a list of the most related pre-requisites to this lesson. Pre-requisites are materials (lessons, projects, exercises, videos, homework, etc.) that are needed before the learner even begins this lesson.
+2. Provide the Learning Objectives and the lesson video
+3. Spell out what the structure of the lesson will be, preferably in a list. If you use a list, each list item in this list can/should match a header inside this lesson.
+4. Provide theory/motivation/background/context. This is ideally more of a "story." It shouldn't _teach_ anything at this point. The purpose of this section should be to
     - Convince the learner that what we're about to learn is worth learning about.
     - Get the learner to start thinking the right headspace (are we learning about syntax or team practices or CS theory or pedagogy or social justice or software?). **Get them to think in the right level of abstraction.**
     - Get the learner to be curious about what they're going to learn!
     - If there is a reference to pop culture, certain histories, etc. that should be explained, explain it, even if it feels like 99% of readers will understand it. In general, a sentence defining something and linking to a Wikipedia page or a YouTube video that defines it will do.
-4. Clearly mark all definitions that can be introduced at the beginning.
-5. Deliver lesson content with a combination of text, code snippets, images, diagrams, tables, lists, and questions.
-6. Summarize the content. Ideally, this summary does not introduce any more content. Ideally, this summary looks very similar to the learning objectives.
+5. Clearly mark all definitions that can be introduced at the beginning.
+6. Deliver lesson content with a combination of text, code snippets, images, diagrams, tables, lists, and questions.
+7. Summarize the content. Ideally, this summary does not introduce any more content. Ideally, this summary looks very similar to the learning objectives.
 
 ### Tips About Designing Lesson Content/Flow
 
@@ -108,3 +127,32 @@ As much as possible, as long as the context allows...
   * Well-written Learn questions stick in the memories of students, and many will want to return to them again. By keeping them typically at the end, students will be able to navigate to the memorable questions faster, and speed up their learning.
 * Use "callouts" to distinguish tangents.
 
+### Exercises
+
+Exercises are a **type** of lesson.
+
+Overall, exercises should try to follow this format as much as possible:
+
+* Use as many different kinds of exercises as possible (reflection! multiple choice! draw a diagram! pull out cards!), but refer to the Toolkit for inspiration.
+* For coding problems, make it testable.
+* For reflection/text/short answer/long answer problems, do not validate the input.
+* Ensure that the solution to a problem can be found with what has been taught in the curriculum.
+  * Do not teach a concept through a question.
+* Be intentional about the sequencing of questions. Start with a straightforward question at the beginning, always. An exercise with an inappropriately tough first question is discouraging.
+* Write questions that are challenging and reinforcing a learning goal; **always avoid** write "trick questions."
+* For questions given in plain text (withou a Learn LMS question), explicitly define how the learner knows they have finished the problem/direction/exercise.
+  * Use time frames (8 minutes, 15 minutes, 20 minutes), an amount to write (1 paragraph, 2 paragraphs, 5 questions, 2 takeaways), or anything else!
+
+Assuming each question takes about 30 seconds-10 minutes to answer...
+* For a **long** exercise, aim for 2-6 questions per learning goal.
+* For a **medium** exercise, aim for 1-3 questions per learning goal.
+* For a **short** exercise, aim for 1-2 questions per learning goal.
+
+### Structuring an Exercise
+
+Overall, exercises should try to follow this format as much as possible:
+
+1. Say what you need before you get started
+1. Say what you will do
+1. Say how to do it, and how they know they're finished
+1. Throughout the exercise or at the end, the exercise should provide feedback or outline how there could be feedback (or if there will be no feedback)
