@@ -84,10 +84,11 @@ Content lessons are a **type** of lesson.
 
 Overall, lessons, or very large sections of lesson, should try to follow this format as much as possible:
 
-1. Say what we need before we get started
+1. Say what we need before we get started (Required materials, Learning objectives, etc)
 1. Say what you will say
 1. Say it
 1. Say what you said
+1. Lesson meta stuff (contributors list, etc)
 
 With more detail...
 
@@ -102,6 +103,7 @@ With more detail...
 5. Clearly mark all definitions that can be introduced at the beginning.
 6. Deliver lesson content with a combination of text, code snippets, images, diagrams, tables, lists, and questions.
 7. Summarize the content. Ideally, this summary does not introduce any more content. Ideally, this summary looks very similar to the learning objectives.
+8. List of contributors, structured from the Lesson Template, filled in by the Curriculum Review Committee
 
 ### Tips About Designing Lesson Content/Flow
 
