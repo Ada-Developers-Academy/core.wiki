@@ -20,10 +20,9 @@ Units are made up of several topics which are broken down further into lessons. 
 
 Simon will produce PRs based on a topic. Reviewees will then produce batch reviews on lessons inside of PRs.
 
-
 ## __Curriculum Tools__
 
-The committee will utilize the organization kanban board, PRs, and issues (TBD) to organize and claim tasks. Each PR will need to be reviewed by at least **two** reviewees. 
+The committee will utilize the organization kanban board, PRs, [Review Commit Code of Conduct and Expectations Guide](https://github.com/Ada-Developers-Academy/core/wiki/Core-Curriculum-Review-Committee), and issues (TBD) to organize and claim tasks. Each PR will need to be reviewed by at least **two** reviewees. 
 
 ### **Kanban Board**
 The Kanban board displays all work contributed to curriculum development. It is split into 5 different columns:
@@ -59,12 +58,14 @@ The Kanban board displays all work contributed to curriculum development. It is 
 
 ## __How to Contribute__
 
+
 To start reviewing curriculum:
 1. First check the organization kanban board to check which PR's are available in the **In first review** or **In second review** columns.
 2. Select a card, move it to 'In first review' (this may change depending on permissions of committee members). 
        - Feel free to spark conversation in comments about the content within a lesson. Audrey and Simon will respond once PR is in 'Magician Review'. 
-3. Once finished with batch review, move Kanban card to 'In Second Review' to notify other committee members that you are finished. 
-4. Keep in touch in the C15 curriculum review [slack](Join me on Slack — it’s a faster, simpler way to work. Sign up here, from any device: https://join.slack.com/t/c15curriculumreview/shared_invite/zt-ixfcbozb-BDjJvGzsMIMK8Bzvuj2QiA) 
+3. Refer to 
+4. Once finished with batch review, move Kanban card to 'In Second Review' to notify other committee members that you are finished. 
+5. Keep in touch in the C15 curriculum review [slack](https://join.slack.com/t/c15curriculumreview/shared_invite/zt-ixfcbozb-BDjJvGzsMIMK8Bzvuj2QiA) 
 
 Audrey will monitor the Kanban board and ping members on slack for PRs that need review.
 
