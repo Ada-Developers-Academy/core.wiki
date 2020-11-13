@@ -33,24 +33,40 @@ The Kanban board displays all work contributed to curriculum development. It is 
 * In First Review: PR currently being reviewed. Refer to the assignee photo to see who the reviewer is.
 * In Second Review: PR in the second review phase. If only one assignee is present on card, another reviewer needs to be assigned. 
 * Needs Magician Review: Last step before merge into Main. Simon and/or Audrey will discuss reviews and/or merge in changes.
-* In Main: PRs mergeed into main
+* In Main: PRs merged into main
 
 ### **Pull Request Labels** 
 
 * [**Needs Learn**](https://github.com/Ada-Developers-Academy/core/issues?q=is%3Aopen+is%3Apr+label%3A%22Needs%3A+Learn%22)
-    - Each lesson will be published in Learn and will require Learn markdown for callouts, headings, challenges, etc. 
+    - Each lesson will be published in Learn and requires Learn markdown for callouts, headings, challenges, etc. 
 * [**Needs Visual**](https://github.com/Ada-Developers-Academy/core/issues?q=is%3Apr+is%3Aopen+label%3A%22Needs%3A+Visuals%22)
     - The goal for each lesson is to provide a relevant visual (video, photo, meme, etc.) to aid in students learning. 
-* [**Length: Long**](https://github.com/Ada-Developers-Academy/core/issues?q=is%3Apr+is%3Aopen+label%3A%22Length%3A+Long%22)
+* **Priority**: ranks PRs by its urgency to meet a deadline
+     - [**Priority: High**](https://github.com/Ada-Developers-Academy/core/issues?q=is%3Aopen+is%3Apr+label%3A%22Priority%3A+High%22)
+           - Review and publish needed within 24-48 hours. 
+     - [**Priority: Medium**](https://github.com/Ada-Developers-Academy/core/issues?q=is%3Aopen+is%3Apr+label%3A%22Priority%3A+Medium%22)
+           - Review and publish needed within 7-10 days.
+     - [**Priority: Low**](https://github.com/Ada-Developers-Academy/core/issues?q=is%3Aopen+is%3Apr+label%3A%22Priority%3A+Low%22)
+           - No urgent need to review and publish within a month.
+* **Length**: Measures the time and effort it may take to review PRs.
+     - [**Length: Long**](https://github.com/Ada-Developers-Academy/core/issues?q=is%3Apr+is%3Aopen+label%3A%22Length%3A+Long%22)
+           - Long PRs consist of longer lessons. These can benefit from having 3 reviewers.
+     - [**Length: Medium**](https://github.com/Ada-Developers-Academy/core/issues?q=is%3Aopen+is%3Apr+label%3A%22Length%3A+Medium%22)
+           - Medium length PRs. 2 reviewers are sufficient enough. 
+     - [**Length: Short**](https://github.com/Ada-Developers-Academy/core/issues?q=is%3Apr+is%3Aopen+label%3A%22Length%3A+Short%22)
+           - Short lessons. Busy reviewers may benefit from tackling these PRs during busy weeks.
+
 
 ## __How to Contribute__
 
 To start reviewing curriculum:
 1. First check the organization kanban board to check which PR's are available in the **In first review** or **In second review** columns.
 2. Select a card, move it to 'In first review' (this may change depending on permissions of committee members). 
+       - Feel free to spark conversation in comments about the content within a lesson. Audrey and Simon will respond once PR is in 'Magician Review'. 
 3. Once finished with batch review, move Kanban card to 'In Second Review' to notify other committee members that you are finished. 
+4. Keep in touch in the C15 curriculum review [slack](Join me on Slack — it’s a faster, simpler way to work. Sign up here, from any device: https://join.slack.com/t/c15curriculumreview/shared_invite/zt-ixfcbozb-BDjJvGzsMIMK8Bzvuj2QiA) 
 
-Audrey will review Kanban board periodically throughout the day and ping members on slack for PRs that need review.
+Audrey will monitor the Kanban board and ping members on slack for PRs that need review.
 
 
 
