@@ -25,14 +25,14 @@ Simon will produce PRs based on a topic. Reviewees will then produce batch revie
 The committee will utilize the organization kanban board, PRs, [Review Commit Code of Conduct and Expectations Guide](https://github.com/Ada-Developers-Academy/core/wiki/Core-Curriculum-Review-Committee), and issues (TBD) to organize and claim tasks. Each PR will need to be reviewed by at least **two** reviewees. 
 
 ### **Kanban Board**
-The Kanban board displays all work contributed to curriculum development. It is split into 5 different columns:
+The Kanban board displays all work contributed to curriculum development that will be managed by Audrey. It is split into 5 different columns:
 
-* In Development: describes lessons in PR that are still in the writing/brainstorming stage that could use a suggestion or two. 
-* Ready for Review: PR consisting of lessons ready to be reviewed. 
-* In First Review: PR currently being reviewed. Refer to the assignee photo to see who the reviewer is.
-* In Second Review: PR in the second review phase. If only one assignee is present on card, another reviewer needs to be assigned. 
-* Needs Magician Review: Last step before merge into Main. Simon and/or Audrey will discuss reviews and/or merge in changes.
-* In Main: PRs merged into main
+* **In Development**: describes lessons in PR that are still in the writing/brainstorming stage that could use a suggestion or two. 
+* **Ready for Review**: PR consisting of lessons ready to be reviewed. 
+* **In First Review**: PR currently being reviewed. Refer to the assignee photo to see who the reviewer is.
+* **In Second Review**: PR in the second review phase. If only one assignee is present on card, another reviewer needs to be assigned. 
+* **Needs Magician Review**: The last step before merge into Main. Simon and/or Audrey will discuss reviews and/or merge in changes.
+* **In Main**: PRs merged into main
 
 ### **Pull Request Labels** 
 
@@ -63,11 +63,9 @@ To start reviewing curriculum:
 1. First check the organization kanban board to check which PR's are available in the **In first review** or **In second review** columns.
 2. Select a card, move it to 'In first review' (this may change depending on permissions of committee members). 
        - Feel free to spark conversation in comments about the content within a lesson. Audrey and Simon will respond once PR is in 'Magician Review'. 
-3. Refer to 
-4. Once finished with batch review, move Kanban card to 'In Second Review' to notify other committee members that you are finished. 
-5. Keep in touch in the C15 curriculum review [slack](https://join.slack.com/t/c15curriculumreview/shared_invite/zt-ixfcbozb-BDjJvGzsMIMK8Bzvuj2QiA) 
+3. Once finished with batch review, move Kanban card to 'In Second Review' to notify other committee members that you are finished. 
+4. Keep in touch in the C15 curriculum review [slack](https://join.slack.com/t/c15curriculumreview/shared_invite/zt-ixfcbozb-BDjJvGzsMIMK8Bzvuj2QiA). Feel free to share questions, comments, concerns, and ideas you'd like to share with the committee.
 
-Audrey will monitor the Kanban board and ping members on slack for PRs that need review.
 
 
 
