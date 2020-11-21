@@ -34,6 +34,7 @@
 
 <!-- Can be async -->
 <!-- Written to be synchronous -->
+<!-- Ideal Format: Small groups, large groups, roundtables, etc. -->
 
 ## Goal
 
@@ -48,3 +49,18 @@ Our goal is
 
 
 ```
+
+
+## Prettier Ignore for Challenges
+Learn syntax requires bullet points to be `*`, and Prettier formats bullet points to `-`. Use this syntax around challenges and we'll format all other text.
+
+```markdown
+<!-- prettier-ignore-start -->
+### !challenge
+
+
+### !end-challenge
+<!-- prettier-ignore-end -->
+```
+
+TODO: Make a real regex pattern so we can run this multiple times on all files and it doesn't "stack" comments
