@@ -64,3 +64,18 @@ Learn syntax requires bullet points to be `*`, and Prettier formats bullet point
 ```
 
 TODO: Make a real regex pattern so we can run this multiple times on all files and it doesn't "stack" comments
+
+# Practice
+
+Worksheets and stuff.
+
+```markdown
+# Practice: Exception Handling
+
+## Directions
+
+Complete all questions below.
+
+## Practice
+
+```
