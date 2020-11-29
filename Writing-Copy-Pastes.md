@@ -1,3 +1,8 @@
+# Fake Names
+To prevent bias, use a name generator whenever you need a hypothetical name. Concrete names and characters can help make material easier to understand.
+
+- https://www.name-generator.org.uk/quick/
+
 # Lesson
 
 ```
