@@ -70,6 +70,42 @@ Learn syntax requires bullet points to be `*`, and Prettier formats bullet point
 
 TODO: Make a real regex pattern so we can run this multiple times on all files and it doesn't "stack" comments
 
+## Prettier Ignore, Deletes Cruft, Empty ID, Multiple Choice
+
+```markdown
+<!-- Question  -->
+
+<!-- prettier-ignore-start -->
+### !challenge
+
+* type: multiple-choice
+* id: 
+* title: [text, a short question title]
+
+##### !question
+
+[markdown, your question]
+
+##### !end-question
+
+##### !options
+
+* [Option 1]
+* [Option 2]
+* [Option 3, etc]
+
+##### !end-options
+
+##### !answer
+
+* [Option 2 (the correct answer)]
+
+##### !end-answer
+
+### !end-challenge
+<!-- prettier-ignore-end -->
+```
+
 # Practice
 
 Worksheets and stuff.
