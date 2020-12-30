@@ -108,7 +108,7 @@ TODO: Make a real regex pattern so we can run this multiple times on all files a
 
 ## Prettier Ignore, Deletes Cruft, Empty ID, Python Snippet
 
-```markdown
+<pre>
 <!-- Question 1 -->
 
 <!-- prettier-ignore-start -->
@@ -152,7 +152,7 @@ An example of a working implementation:
 ### !end-explanation
 ### !end-challenge
 <!-- prettier-ignore-end -->
-```
+</pre>
 
 # Practice
 
