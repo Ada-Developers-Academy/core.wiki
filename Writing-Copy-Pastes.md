@@ -73,7 +73,7 @@ TODO: Make a real regex pattern so we can run this multiple times on all files a
 ## Prettier Ignore, Deletes Cruft, Empty ID, Multiple Choice
 
 ```markdown
-<!-- Question  -->
+<!-- Question 4 -->
 
 <!-- prettier-ignore-start -->
 ### !challenge
