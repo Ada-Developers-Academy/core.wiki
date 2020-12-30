@@ -106,6 +106,54 @@ TODO: Make a real regex pattern so we can run this multiple times on all files a
 <!-- prettier-ignore-end -->
 ```
 
+## Prettier Ignore, Deletes Cruft, Empty ID, Python Snippet
+
+```markdown
+<!-- Question 1 -->
+
+<!-- prettier-ignore-start -->
+### !challenge
+
+* type: code-snippet
+* language: python3.6
+* id: 
+* title: 
+
+### !question
+
+Question goes here
+
+### !end-question
+### !placeholder
+
+```python
+def func_that_always_returns_true():
+    pass
+```
+### !end-placeholder
+### !tests
+```python
+import unittest
+from main import *
+
+class TestChallenge(unittest.TestCase):
+  def test_returns_true(self):
+      self.assertTrue(func_that_always_returns_true())
+```
+### !end-tests
+### !explanation
+
+An example of a working implementation:
+
+```python
+
+```
+
+### !end-explanation
+### !end-challenge
+<!-- prettier-ignore-end -->
+```
+
 # Practice
 
 Worksheets and stuff.
