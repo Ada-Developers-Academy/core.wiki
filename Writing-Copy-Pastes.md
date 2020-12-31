@@ -109,9 +109,9 @@ TODO: Make a real regex pattern so we can run this multiple times on all files a
 ## Prettier Ignore, Deletes Cruft, Empty ID, Python Snippet
 
 <pre>
-<!-- Question 1 -->
+< !-- Question 1 -->
 
-<!-- prettier-ignore-start -->
+< !-- prettier-ignore-start -->
 ### !challenge
 
 * type: code-snippet
@@ -151,7 +151,7 @@ An example of a working implementation:
 
 ### !end-explanation
 ### !end-challenge
-<!-- prettier-ignore-end -->
+< !-- prettier-ignore-end -->
 </pre>
 
 # Practice
