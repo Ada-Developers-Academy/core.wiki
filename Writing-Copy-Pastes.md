@@ -137,8 +137,8 @@ import unittest
 from main import *
 
 class TestChallenge(unittest.TestCase):
-  def test_returns_true(self):
-      self.assertTrue(func_that_always_returns_true())
+    def test_returns_true(self):
+        self.assertTrue(func_that_always_returns_true())
 ```
 ### !end-tests
 ### !explanation
