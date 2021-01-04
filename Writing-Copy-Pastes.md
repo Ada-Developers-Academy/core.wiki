@@ -110,18 +110,15 @@ TODO: Make a real regex pattern so we can run this multiple times on all files a
 
 <pre>
 < !-- Question 1 -->
-
 < !-- prettier-ignore-start -->
 ### !challenge
-
 * type: code-snippet
 * language: python3.6
 * id: 
 * title: 
-
 ### !question
 
-Question goes here
+
 
 ### !end-question
 ### !placeholder
