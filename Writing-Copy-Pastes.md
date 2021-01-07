@@ -165,3 +165,29 @@ Complete all questions below.
 ## Practice
 
 ```
+
+# Takeaway Question
+
+Fix the comments (remove the space between `< !`)
+
+<pre>
+< !-- Question Takeaway -->
+< !-- prettier-ignore-start -->
+### !challenge
+* type: paragraph
+* id: 
+* title: NameOfLesson
+##### !question
+
+What was your biggest takeaway from this lesson? Feel free to answer in 1-2 sentences, draw a picture and describe it, or write a poem, an analogy, or a story.
+
+##### !end-question
+##### !placeholder
+
+My biggest takeaway from this lesson is...
+
+##### !end-placeholder
+### !end-challenge
+< !-- prettier-ignore-end -->
+
+</pre>
