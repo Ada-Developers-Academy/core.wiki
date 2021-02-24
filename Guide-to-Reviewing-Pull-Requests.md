@@ -1,6 +1,6 @@
 Here are things to consider when reviewing Pull Requests to Ada Curriculum:
 
-* **We value curriculum that is as clear to everyone as it can be**, so if something in a Pull Request isn't totally clear to you, please call that out! Your experience reading the curriculum changes is incredibly valuable!
+* **We value curriculum that is as clear to everyone as it can be**, so if something in a Pull Request isn't totally clear to you, please call that out! Your experience reading the curriculum is incredibly valuable - it should shape the curriculum!
 
 * **We use [this style guide](Writing-Style-Guide) to inform the way we write curriculum.** Make sure to read it before reviewing so we are all aligned.
 
