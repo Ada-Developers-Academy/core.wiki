@@ -66,6 +66,13 @@ Learn markdown supports div elements and inline HTML. This allows us to adjust t
 ```
 Feel free to use markdown preview apps like [Markdown Live Preview](https://markdownlivepreview.com/) to test table stylings.
 
+## Tables Used to Explain Syntax Piece by Piece (with Pieces of Code)
+
+```markdown
+| <div style="min-width:200px;"> Piece of Code </div> | Notes |
+| --- | --- |
+| | |
+```
 
 ## Prettier Ignore for Challenges
 Learn syntax requires bullet points to be `*`, and Prettier formats bullet points to `-`. Use this syntax around challenges and we'll format all other text.
