@@ -2,6 +2,7 @@
 
 Ada Core Repos (Blocks):
 
+* [Core `course.yaml` (config file)](https://github.com/Ada-Developers-Academy/core/blob/main/course.yaml)
 * [About Ada](https://github.com/Ada-Developers-Academy/core-about-ada)
 * [Unit 1](https://github.com/Ada-Developers-Academy/core-unit-1)
 * Unit 2
