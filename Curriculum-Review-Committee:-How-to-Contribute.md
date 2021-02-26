@@ -1,5 +1,3 @@
-# Curriculum Review Committee: How to Contribute
-
 __The Team__:
 
 * Merge Magicians: [@Simon](https://github.com/tildeee) and [@Audrey](https:/github.com/audreyandoy)
