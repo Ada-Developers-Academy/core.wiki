@@ -1,5 +1,11 @@
 # Curriculum Review Committee: How to Contribute
 
+__The Team__:
+
+* Merge Magicians: [@Simon](https://github.com/tildeee) and [@Audrey](https:/github.com/audreyandoy)
+* Kanboard Maintainee: [@Audrey](https:/github.com/audreyandoy)
+* Reviewees: (list staff here) 
+
 ## __Curriculum Tools__
 
 The committee will utilize the organization kanban board, PRs, [Review Commit Code of Conduct and Expectations Guide](https://github.com/Ada-Developers-Academy/core/wiki/Core-Curriculum-Review-Committee), and issues (TBD) to organize and claim tasks. Each PR will need to be reviewed by at least **two** reviewees. 
