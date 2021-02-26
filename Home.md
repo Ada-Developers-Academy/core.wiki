@@ -11,7 +11,7 @@ Ada Core Repos (Blocks):
 * [Problem-Solving Exercises (PSEs)](https://github.com/Ada-Developers-Academy/core-pses)
 
 
-
+Please use the sidebar to navigate.
 
 
  
