@@ -37,10 +37,6 @@ To prevent bias, use a name generator whenever you need a hypothetical name. Con
 ```
 # Activity: 
 
-<!-- Can be async -->
-<!-- Written to be synchronous -->
-<!-- Ideal Format: Small groups, large groups, roundtables, etc. -->
-
 ## Goal
 
 Our goal is
@@ -54,6 +50,21 @@ Our goal is
 
 
 ```
+
+
+## Tables
+Learn markdown supports div elements and inline HTML. This allows us to adjust the width and height of table columns like so:
+
+```markdown
+<div style="text-align:center;">
+
+| <div style="width:100px;">item</div> | <div style="width:50px">price</div>  |
+| -----------------------------------  | -----------------------------------  | 
+|              ice cream               |                $2                    |
+
+</div>
+```
+Feel free to use markdown preview apps like [Markdown Live Preview](https://markdownlivepreview.com/) to test table stylings.
 
 
 ## Prettier Ignore for Challenges
