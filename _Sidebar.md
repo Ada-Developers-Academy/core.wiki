@@ -7,3 +7,6 @@ Ada Core Repos (Blocks):
 * [Lightning Talks](https://github.com/Ada-Developers-Academy/core-lightning-talks)
 * [Projects](https://github.com/Ada-Developers-Academy/core-projects)
 * [Problem-Solving Exercises (PSEs)](https://github.com/Ada-Developers-Academy/core-pses)
+
+Curriculum Review Committee:
+
