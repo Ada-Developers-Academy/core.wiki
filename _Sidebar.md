@@ -10,3 +10,7 @@ Ada Core Repos (Blocks):
 
 Curriculum Review Committee:
 
+* [Overview](https://github.com/Ada-Developers-Academy/core/wiki/Curriculum-Review-Committee:-Overview)
+* [How to Contribute](https://github.com/Ada-Developers-Academy/core/wiki/Curriculum-Review-Committee:-How-to-Contribute)
+* [Guide to Reviewing Pull Requests](https://github.com/Ada-Developers-Academy/core/wiki/Guide-to-Reviewing-Pull-Requests)
+
