@@ -8,6 +8,15 @@ Ada Core Repos (Blocks):
 * [Projects](https://github.com/Ada-Developers-Academy/core-projects)
 * [Problem-Solving Exercises (PSEs)](https://github.com/Ada-Developers-Academy/core-pses)
 
+Contributing to Curriculum:
+
+* [Writing Style Guide](https://github.com/Ada-Developers-Academy/core/wiki/Writing-Style-Guide)
+* [Creating Video Lessons](https://github.com/Ada-Developers-Academy/core/wiki/Creating-Video-Lessons)
+* [Templates and Stubs](https://github.com/Ada-Developers-Academy/core/wiki/Templates-and-Stubs)
+
+Teaching and Learning at Ada:
+* [Toolkit](https://github.com/Ada-Developers-Academy/core/wiki/Toolkit)
+
 Curriculum Review Committee:
 
 * [Overview](https://github.com/Ada-Developers-Academy/core/wiki/Curriculum-Review-Committee:-Overview)
