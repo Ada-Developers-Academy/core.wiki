@@ -171,12 +171,12 @@ An example of a working implementation:
 < !-- prettier-ignore-end -->
 </pre>
 
-# Practice
+# Problem Set
 
 Worksheets and stuff.
 
 ```markdown
-# Practice: Exception Handling
+# Problem Set: Exception Handling
 
 ## Directions
 
