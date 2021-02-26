@@ -1,3 +1,5 @@
+# Curriculum Review Committee: Overview
+
 This describes the overall premise of a group of folks wanting to review the curriculum for Ada Developer Academy's core program.
 
 This committee should be a group of individuals from different backgrounds committed to the **quality and practicality** of this curriculum, the program it supports (Ada Developer Academy's core program), and [the mission it supports](https://adadevelopersacademy.org/organization/).
@@ -58,10 +60,5 @@ Reviewers and curriculum developers should prioritize feedback on proofreading a
 
 ## Communication & Resources
 
-- [The core wiki](https://github.com/Ada-Developers-Academy/core/wiki)
 - [The Curriculum Review Committee GitHub Team](https://github.com/orgs/Ada-Developers-Academy/teams)
 - [Curriculum Review Kanban Board](https://github.com/Ada-Developers-Academy/core/projects/1)
-
-## Curriculum Deployment
-
-Ideally, this curriculum publishes what is on the `main` branch every night at 3AM PST/PDT.
