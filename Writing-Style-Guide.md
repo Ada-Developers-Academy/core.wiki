@@ -45,24 +45,6 @@ Accessibility in our curriculum voice means intentionally increasing access to e
   * We believe "it's okay if I don't understand everything about this lesson right away" and "I don't need to know everything," and we share that believe through our curriculum.
 * We do not assume access to objective truth. We celebrate the gray-- there is not one right way or one right answer.
 
-## Grammar
-
-As much as possible, as long as the context allows...
-
-* Write in the present tense
-* If we must use pronouns, prefer "we" and try to make it clear who "we" is
-  * Is it "we" developers in tech? Is it "we" educators? Is it "we" activists?
-  * When possible, avoid identifying "we" as Ada Developers Academy staff-- this reinvokes the dynamic that the readers are not experts, and that Ada Developers Academy staff owns the curriculum and "are experts."
-  * Otherwise, if not specified, "we" should mean "the Ada community members following this lesson and I, taking on the role of learners."
-  * Using the second-person ("you") is acceptable during guided directions/steps.
-* When giving directions or steps...
-  * Put the steps in a list, or summarize the steps in a list
-  * Write imperative statements as the first sentence per direction/step. ("Consider A," "Follow B," "Do C," "Answer D.")
-  * Consider using second-person ("you") or third-person ("we"), but remain consistent throughout the entire lesson. Avoid mixing "you" and "we" in these sections, to avoid invoking a dynamic that separates the curriculum from the user.
-* Avoid being referential to the curriculum directly; if we must invoke a previous or future lesson, refer to it by concept.
-* If it is important to refer to a specific lesson, link to it directly as best as you can. Do not describe "where" the lesson is. It is better to have a link that will break in the future as opposed to directions on how to "navigate" to that lesson.
-* If you are teaching an exception to a rule to something, separate this knowledge into its own paragraph, and away from a paragraph with definitions/introductions. This allows students to clearly separate what is typical and what is atypical.
-
 ## Lesson Structure
 
 A lesson is something that **teaches/introduces knowledge for 1-5 specific learning goals**, **reinforces knowledge for 1-5 specific learning goals,** or **practices a skill for 1-5 specific learning goals.**
@@ -137,11 +119,11 @@ As much as possible, as long as the context allows...
   * Well-written Learn questions stick in the memories of students, and many will want to return to them again. By keeping them typically at the end, students will be able to navigate to the memorable questions faster, and speed up their learning.
 * Use "callouts" to distinguish tangents.
 
-### Exercises
+### ExerProblem Setscises
 
-Exercises are a **type** of lesson.
+Problem Sets are a **type** of lesson.
 
-Overall, exercises should try to follow this format as much as possible:
+Overall, problem sets should try to follow this format as much as possible:
 
 * Use as many different kinds of exercises as possible (reflection! multiple choice! draw a diagram! pull out cards!), but refer to the Toolkit for inspiration.
 * For coding problems, make it testable.
@@ -158,7 +140,7 @@ Assuming each question takes about 30 seconds-10 minutes to answer...
 * For a **medium** exercise, aim for 1-3 questions per learning goal.
 * For a **short** exercise, aim for 1-2 questions per learning goal.
 
-### Structuring an Exercise
+### Structuring a Problem Set
 
 Overall, exercises should try to follow this format as much as possible:
 
