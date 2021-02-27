@@ -18,11 +18,14 @@
   * Don't present anti-patterns with code examples
   * If we don't want students to write that code, then don't write it yourself.
 * Teach a lesson with the principles of what someone _should_ do, rather than what they should _not_ do
+  * Assume that instructors/folks with direct relationships with students can say what not to do.
 * Feel free to generate `id`s with [short id](https://shortunique.id/) or some other tool
   * Pro-tip: a word with no hyphens means that when you double click on it, it selects the entire word (rather than needing to use cursor movement or keystrokes to "aim" for selecting it). This is helpful when working on many lessons and challenges :)
 * Challenge "titles" should be the name of the Lesson, matched exactly
   * Exception: Do not add the prefixes such as "Problem Set:" or "Activity: " because colons break titles (even in quotes)
 * Every code challenge should have an example implementation in its explanation. Refer to the Templates and Stubs.
+* **Bold** a vocabulary word represented in the vocab table the _first_ instance it is introduced. Feel free to use _italics_ to emphasize subsequent mentions.
+  * Otherwise, prefer using italics for places of emphasis
 
 ## Naming folders and files:
 
@@ -113,7 +116,7 @@ Description of topic in config: `"Intro to Command Line, Intro to Computer Memor
 
 * Writing is different than conversation
   * Conversational tone and levity is good! Don't take that away
-  * Written words are not ephemeral-- a tangential paragraph that takes up a lot of space detracts value from the lesson (whereas a tangent in a conversation 
+  * Written words are not ephemeral-- a tangential paragraph that takes up a lot of space detracts value from the lesson (whereas a tangent in a conversation can live as a moment in time, and a small thought)
   * Place value in grammar, clarity
   * Reading is _hard_. Consider the amount of mental work it takes to get through your paragraph. Gut check: If someone told you the sentence in a coffee shop, would you be able to hold the sentence in your head?
 * Put effort into formatting, organization, and structure of words, punctuation, headers, etc.
