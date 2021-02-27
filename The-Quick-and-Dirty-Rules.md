@@ -1,7 +1,7 @@
 ## Writing Mechanics
 
 * Don't make up your own names, use a name generator (or be extremely thoughtful about it).
-  * Questions to keep in mind: When was the last time I used a name from a culture different from mine?
+  * Question to keep in mind: When was the last time I used a name from a culture different from mine?
   * [One example name generator](https://www.name-generator.org.uk/quick/)
 * Use [prettier.io](https://prettier.io/) and run this formatter after/during every change.
   * This helps the team conform on things like spacing, spaces, bullets, header styles, etc.
