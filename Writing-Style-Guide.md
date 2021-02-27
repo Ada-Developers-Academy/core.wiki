@@ -119,7 +119,7 @@ As much as possible, as long as the context allows...
   * Well-written Learn questions stick in the memories of students, and many will want to return to them again. By keeping them typically at the end, students will be able to navigate to the memorable questions faster, and speed up their learning.
 * Use "callouts" to distinguish tangents.
 
-### ExerProblem Setscises
+### Problem Sets
 
 Problem Sets are a **type** of lesson.
 
