@@ -55,10 +55,10 @@ There are three kinds of lessons:
     * Best for teaching or introducing knowledge for 1-5 specific LGs.
     * Great at the "Knowledge," "Understanding," and "Applying" levels of Bloom's Taxonomy.
     * Content Lessons will have 0+ sections that are either focused on teaching a concept, or guided directions for implementing something.
-2. Practice (Exercises) and Activities
+2. Problem Sets and Activities
     * Best for reinforcing knowledge or practicing a skill for 1-5 specific LGs.
     * Great at the "Knowledge," "Understanding," and "Applying" levels of Bloom's Taxonomy.
-    * Exercises will have 1+ sections that outline the expectations, how someone knows they've met the expectations, and the directions to lead to that goal.
+    * Problem Sets and Activities will have 1+ sections that outline the expectations, how someone knows they've met the expectations, and the directions to lead to that goal.
 
 As per our curriculum philosophy:
 
@@ -82,18 +82,16 @@ Overall, lessons, or very large sections of lesson, should try to follow this fo
 
 With more detail...
 
-1. Provide a list of the most related pre-requisites to this lesson. Pre-requisites are materials (lessons, projects, exercises, videos, homework, etc.) that are needed before the learner even begins this lesson.
+1. Provide a list of the most related pre-requisites to this lesson. Pre-requisites are materials (lessons, projects, problem sets, videos, homework, etc.) that are needed before the learner even begins this lesson.
 2. Provide the Learning Objectives and the lesson video
-3. Spell out what the structure of the lesson will be, preferably in a list. If you use a list, each list item in this list can/should match a header inside this lesson.
-4. Provide theory/motivation/background/context. This is ideally more of a "story." It shouldn't _teach_ anything at this point. The purpose of this section should be to
+3. Provide theory/motivation/background/context. This is ideally more of a "story." It shouldn't _teach_ anything at this point. The purpose of this section should be to
     - Convince the learner that what we're about to learn is worth learning about.
     - Get the learner to start thinking the right headspace (are we learning about syntax or team practices or CS theory or pedagogy or social justice or software?). **Get them to think in the right level of abstraction.**
     - Get the learner to be curious about what they're going to learn!
     - If there is a reference to pop culture, certain histories, etc. that should be explained, explain it, even if it feels like 99% of readers will understand it. In general, a sentence defining something and linking to a Wikipedia page or a YouTube video that defines it will do.
-5. Clearly mark all definitions that can be introduced at the beginning.
+4. Clearly mark all definitions that can be introduced at the beginning.
+5. Spell out what the structure of the lesson will be, preferably in a list. If you use a list, each list item in this list can/should match/correspond to a header inside this lesson.
 6. Deliver lesson content with a combination of text, code snippets, images, diagrams, tables, lists, and questions.
-7. Summarize the content. Ideally, this summary does not introduce any more content. Ideally, this summary looks very similar to the learning objectives.
-8. List of contributors, structured from the Lesson Template, filled in by the Curriculum Review Committee
 
 ### Tips About Designing Lesson Content/Flow
 
