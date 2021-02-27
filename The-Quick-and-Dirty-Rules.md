@@ -3,8 +3,10 @@
 * Don't make up your own names, use a name generator (or be extremely thoughtful about it).
   * Questions to keep in mind: When was the last time I used a non-eurocentric name?
   * [One example name generator](https://www.name-generator.org.uk/quick/)
-* Use [prettier.io](https://prettier.io/)
-  * This messes up Learn challenges. Refer to [Templates and Stubs](https://github.com/Ada-Developers-Academy/core/wiki/Templates-and-Stubs) to find the `prettier-ignore` syntax
+* Use [prettier.io](https://prettier.io/) and run this formatter after/during every change.
+  * This helps the team conform on things like spacing, spaces, bullets, header styles, etc.
+  * Exclude formatting for changes on `config.yaml`
+  * This formatting messes up Learn challenges. Refer to [Templates and Stubs](https://github.com/Ada-Developers-Academy/core/wiki/Templates-and-Stubs) to find the `prettier-ignore` syntax
   * It also makes tables look weird. That's fine and a necessary evil (lol)
 * Avoid the word "just" unless referring to the idea of "doing just enough"
 * Do not use words like "simple," "obvious," "easy."
