@@ -123,6 +123,24 @@ Description of topic in config: `"Intro to Command Line, Intro to Computer Memor
   * Each student carries the expectation that each sentence presents new information that would serve them if they absorbed it.
   * Evaluate each paragraph: If a student got "hung up" on this paragraph, would it have been wasted effort?
 
+## Grammar
+
+As much as possible, as long as the context allows...
+
+* Write in the present tense
+* If we must use pronouns, prefer "we" and try to make it clear who "we" is
+  * Is it "we" developers in tech? Is it "we" educators? Is it "we" activists?
+  * When possible, avoid identifying "we" as Ada Developers Academy staff-- this reinvokes the dynamic that the readers are not experts, and that Ada Developers Academy staff owns the curriculum and "are experts."
+  * Otherwise, if not specified, "we" should mean "the Ada community members following this lesson and I, taking on the role of learners."
+  * Using the second-person ("you") is acceptable during guided directions/steps.
+* When giving directions or steps...
+  * Put the steps in a list, or summarize the steps in a list
+  * Write imperative statements as the first sentence per direction/step. ("Consider A," "Follow B," "Do C," "Answer D.")
+  * Consider using second-person ("you") or third-person ("we"), but remain consistent throughout the entire lesson. Avoid mixing "you" and "we" in these sections, to avoid invoking a dynamic that separates the curriculum from the user.
+* Avoid being referential to the curriculum directly; if we must invoke a previous or future lesson, refer to it by concept.
+* If it is important to refer to a specific lesson, link to it directly as best as you can. Do not describe "where" the lesson is. It is better to have a link that will break in the future as opposed to directions on how to "navigate" to that lesson.
+* If you are teaching an exception to a rule to something, separate this knowledge into its own paragraph, and away from a paragraph with definitions/introductions. This allows students to clearly separate what is typical and what is atypical.
+
 ## Git Commit Convention
 
 Prefix the commit message with the name of the lesson (lower-kebab-case) that is changed in this commit.
