@@ -13,6 +13,7 @@ Contributing to Curriculum:
 * [Writing Style Guide](https://github.com/Ada-Developers-Academy/core/wiki/Writing-Style-Guide)
 * [Creating Video Lessons](https://github.com/Ada-Developers-Academy/core/wiki/Creating-Video-Lessons)
 * [Templates and Stubs](https://github.com/Ada-Developers-Academy/core/wiki/Templates-and-Stubs)
+* [Quick and Dirty Rules](https://github.com/Ada-Developers-Academy/core/wiki/The-Quick-and-Dirty-Rules)
 
 Teaching and Learning at Ada:
 * [Toolkit](https://github.com/Ada-Developers-Academy/core/wiki/Toolkit)
