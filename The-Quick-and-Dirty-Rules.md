@@ -117,14 +117,16 @@ Description of topic in config: `"Intro to Command Line, Intro to Computer Memor
 * Writing is different than conversation
   * Conversational tone and levity is good! Don't take that away
   * Written words are not ephemeral-- a tangential paragraph that takes up a lot of space detracts value from the lesson (whereas a tangent in a conversation can live as a moment in time, and a small thought)
-  * Place value in grammar, clarity
+  * Place value in understandable grammar and clarity
   * Reading is _hard_. Consider the amount of mental work it takes to get through your paragraph. Gut check: If someone told you the sentence in a coffee shop, would you be able to hold the sentence in your head?
+  * Emphasis is communicated differently between written and spoken word. Use visual cues, callouts, whitespace, section headers, italics, tables, etc, to create emphasis.
 * Put effort into formatting, organization, and structure of words, punctuation, headers, etc.
   * The markdown that you write is the markdown that all instructors will wade through. Have compassion for your future self-- delete comments, condense spaces when possible, and use ample whitespace to help someone read the markdown.
 * Prefer shorter paragraphs. One-line paragraphs are valid and should be used often.
 * Every sentence should contribute meaning to the lesson, and meaning to the student.
   * Each student carries the expectation that each sentence presents new information that would serve them if they absorbed it.
   * Evaluate each paragraph: If a student got "hung up" on this paragraph, would it have been wasted effort?
+* For complex or important concepts, repetition is _great_!
 
 ## Grammar
 
