@@ -31,7 +31,6 @@ To prevent bias, use a name generator whenever you need a hypothetical name. Con
 
 # Activity
 
-- The comments "Can be async" and "Written to be synchronous" are flags to message the activity needs to activity facilitators.
 - "How to Review" section are things for both the students and instructors to use!
 
 ```
@@ -43,7 +42,7 @@ Our goal is
 
 ## Activity Instructions
 
-### Preparation (if any needed)
+### Preparation (if any needed. Otherwise, remove this section.)
 
 ## How to Review
 
