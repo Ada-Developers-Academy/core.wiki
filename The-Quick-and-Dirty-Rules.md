@@ -22,6 +22,7 @@
   * Pro-tip: a word with no hyphens means that when you double click on it, it selects the entire word (rather than needing to use cursor movement or keystrokes to "aim" for selecting it). This is helpful when working on many lessons and challenges :)
 * Challenge "titles" should be the name of the Lesson, matched exactly
   * Exception: Do not add the prefixes such as "Problem Set:" or "Activity: " because colons break titles (even in quotes)
+* Every code challenge should have an example implementation in its explanation. Refer to the Templates and Stubs.
 
 ## Naming folders and files:
 
