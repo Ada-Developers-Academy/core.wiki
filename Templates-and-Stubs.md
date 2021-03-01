@@ -22,6 +22,12 @@ To prevent bias, use a name generator whenever you need a hypothetical name. Con
 
 ## Summary
 
+Summaries should only be used for longer, more complex lessons with a lot to summarize. For 90% of lessons, the lessons are "straightforward" enough to not need a summary.
+
+Excluding a summary actually helps keep our lessons high-quality; summaries need to change with _each_ update that a lesson receives. This is less about maintenance cost, and more about the harm that's caused when changes are not reflected in the summary, or the work that needs to go into a summary to maintain the flow, story, narrative, and style.
+
+We can ask students to better summarize a lesson by asking them to check the learning goals and vocab table at the top.
+
 ## Check for Understanding
 
 
