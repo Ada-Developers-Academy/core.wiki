@@ -95,6 +95,17 @@ The hidden content
 </details>
 ```
 
+# Images
+
+## Images With a Caption (under discussion)
+
+```html
+<figure style="max-width: 700px; margin: auto; text-align: center;">
+<img src="path_to_img.png" alt="alt text" />
+<figcaption style="font-style: italic;">Fig. Caption that is probably the same as the alt text</figcaption>
+</figure>
+```
+
 # Prettier Ignore for Challenges
 Learn syntax requires bullet points to be `*`, and Prettier formats bullet points to `-`. Use this syntax around challenges and we'll format all other text.
 
