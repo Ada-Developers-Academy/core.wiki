@@ -79,6 +79,18 @@ Feel free to use markdown preview apps like [Markdown Live Preview](https://mark
 | | |
 ```
 
+## Hidden Content That Conforms to the Lesson Margins
+
+```markdown
+<details style="max-width: 700px; margin: auto;">
+    <summary>
+      The visible content
+    </summary>
+
+The hidden content
+</details>
+```
+
 ## Prettier Ignore for Challenges
 Learn syntax requires bullet points to be `*`, and Prettier formats bullet points to `-`. Use this syntax around challenges and we'll format all other text.
 
