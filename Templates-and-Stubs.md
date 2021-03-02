@@ -58,6 +58,8 @@ Our goal is
 
 
 # Tables
+
+## Tables That Avoid Extreme Wrapping
 Learn markdown supports div elements and inline HTML. This allows us to adjust the width and height of table columns like so:
 
 ```markdown
@@ -71,7 +73,7 @@ Learn markdown supports div elements and inline HTML. This allows us to adjust t
 ```
 Feel free to use markdown preview apps like [Markdown Live Preview](https://markdownlivepreview.com/) to test table stylings.
 
-# Tables Used to Explain Syntax Piece by Piece (with Pieces of Code)
+## Tables Used to Explain Syntax Piece by Piece (with Pieces of Code)
 
 ```markdown
 | <div style="min-width:200px;"> Piece of Code </div> | Notes |
@@ -79,7 +81,9 @@ Feel free to use markdown preview apps like [Markdown Live Preview](https://mark
 | | |
 ```
 
-# Hidden Content That Conforms to the Lesson Margins
+# Hidden Content
+
+## Content That Conforms to Lesson Width
 
 ```markdown
 <details style="max-width: 700px; margin: auto;">
