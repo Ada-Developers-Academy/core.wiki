@@ -97,6 +97,13 @@ The hidden content
 
 # Images
 
+## Image With Simple Caption
+
+```markdown
+![alt text](path_to_img.png)
+*Fig. Caption that is probably the same as the alt text*
+```
+
 ## Images With a Caption (under discussion)
 
 ```html
