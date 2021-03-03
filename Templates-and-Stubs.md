@@ -104,11 +104,11 @@ The hidden content
 *Fig. Caption that is probably the same as the alt text*
 ```
 
-## ~~Images <em>With</em> a Caption~~
+## ~~Images With a Caption~~
 
 <strike>
 
-Note that in this version, markdown _does not_ work, so if you try to use backticks for code formatting, or bolding, that will not work.  Instead, html tags are required. `<code>` for backticks, `<em>` for
+Note that in this version, markdown _does not_ work, so if you try to use backticks for code formatting, or bolding, that will not work.  Instead, html tags are required. `<code>` for backticks, or `<span style="font-weight: bold;"></span> for bold (though since there's nothing usefully semantic there, maybe `<b></b>` is fine.  For now, we do not recommend using this layout because of this complication, and the requirement of pretty heavy inline styling. To be revisited is Learn gives us stylesheet functionality.
 
 ```html
 <figure style="max-width: 700px; margin: auto; text-align: center;">
