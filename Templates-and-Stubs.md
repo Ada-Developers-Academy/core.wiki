@@ -104,8 +104,9 @@ The hidden content
 *Fig. Caption that is probably the same as the alt text*
 ```
 
+## ~~Images With a Caption~~
+
 <strike>
-## Images With a Caption
 
 ```html
 <figure style="max-width: 700px; margin: auto; text-align: center;">
@@ -113,6 +114,7 @@ The hidden content
 <figcaption style="font-style: italic;">Fig. Caption that is probably the same as the alt text</figcaption>
 </figure>
 ```
+
 </strike>
 
 # Prettier Ignore for Challenges
