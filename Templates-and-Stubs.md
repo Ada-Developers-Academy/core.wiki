@@ -104,9 +104,9 @@ The hidden content
 *Fig. Caption that is probably the same as the alt text*
 ```
 
-<strike>
-## Images With a Caption
+## ~~Images With a Caption~~
 
+<strike>
 ```html
 <figure style="max-width: 700px; margin: auto; text-align: center;">
 <img src="path_to_img.png" alt="alt text" />
