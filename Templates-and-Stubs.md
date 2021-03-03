@@ -107,8 +107,10 @@ The hidden content
 ## ~~Images With a Caption~~
 
 <strike>
+Note that in this version, markdown _does not_ work, so if you try to use backticks for code formatting, or bolding, that will not work.  Instead, html tags are required. `<code>` for backticks, or `<span style="font-weight: bold;"></span>` for bold (though since there's nothing usefully semantic there, maybe `<b></b>` is fine.  For now, we do not recommend using this layout because of this complication, and the requirement of pretty heavy inline styling. To be revisited if Learn gives us stylesheet functionality.
+</strike>
 
-Note that in this version, markdown _does not_ work, so if you try to use backticks for code formatting, or bolding, that will not work.  Instead, html tags are required. `<code>` for backticks, or `<span style="font-weight: bold;"></span> for bold (though since there's nothing usefully semantic there, maybe `<b></b>` is fine.  For now, we do not recommend using this layout because of this complication, and the requirement of pretty heavy inline styling. To be revisited is Learn gives us stylesheet functionality.
+<strike>
 
 ```html
 <figure style="max-width: 700px; margin: auto; text-align: center;">
