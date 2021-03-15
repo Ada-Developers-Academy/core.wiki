@@ -60,12 +60,12 @@ Our goal is
 # Tables
 
 ## Tables That Avoid Extreme Wrapping
-Learn markdown supports div elements and inline HTML. This allows us to adjust the width and height of table columns like so:
+Learn markdown supports div elements and inline HTML. This allows us to adjust the width and height of table columns. In order to avoid extreme wrapping within columns, every column header's width must be adjusted. The column widths combined must equate to a value between 650-700px, otherwise, the inline HTML will have no effect.
 
 ```markdown
 <div style="text-align:center;">
 
-| <div style="width:100px;">item</div> | <div style="width:50px">price</div>  |
+| <div style="width:350px;">item</div> | <div style="width:350px">price</div> |
 | -----------------------------------  | -----------------------------------  | 
 |              ice cream               |                $2                    |
 
