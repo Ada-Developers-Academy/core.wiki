@@ -46,12 +46,16 @@ We can ask students to better summarize a lesson by asking them to check the lea
 
 Our goal is
 
+## Preparation (if any needed. Otherwise, remove this section.)
+
 ## Activity Instructions
 
-### Preparation (if any needed. Otherwise, remove this section.)
+
 
 ## How to Review
 
+
+## How to Extend
 
 
 ```
